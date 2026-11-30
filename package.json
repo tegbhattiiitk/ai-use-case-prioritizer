@@ -1,0 +1,11 @@
+{
+  "name": "ai-use-case-prioritizer",
+  "version": "1.0.0",
+  "description": "Local AI proposal comparison: exposed weights, budget test, and pilot/defer/investigate recommendations.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

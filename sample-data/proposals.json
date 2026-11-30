@@ -1,0 +1,10 @@
+{
+  "weights": { "value": 0.4, "feasibility": 0.2, "cost": 0.2, "risk": 0.2 },
+  "budget": 100000,
+  "proposals": [
+    { "id": "A", "name": "Support ticket triage", "value": 4, "feasibility": 4, "costUsd": 40000, "risk": 2, "dataApproved": true },
+    { "id": "B", "name": "Contract clause extraction", "value": 5, "feasibility": 3, "costUsd": 90000, "risk": 3, "dataApproved": true },
+    { "id": "C", "name": "Customer churn prediction", "value": 5, "feasibility": 4, "costUsd": 60000, "risk": 2, "dataApproved": false },
+    { "id": "D", "name": "Internal FAQ assistant", "value": 2, "feasibility": 5, "costUsd": 15000, "risk": 1, "dataApproved": true }
+  ]
+}
